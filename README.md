@@ -88,8 +88,5 @@ Building scalable mobile apps, modern web experiences, and reliable backend syst
 
 <img src="https://streak-stats.demolab.com/?user=michaeladel06&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 
-<br/><br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=michaeladel06&style=flat-square&color=0e75b6)
 
 </div>
