@@ -81,8 +81,8 @@ Building scalable mobile apps, modern web experiences, and reliable backend syst
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.shion.dev/api?username=michaeladel06&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=michaeladel06&theme=github_dark&hide_border=true&layout=compact" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=michaeladel06&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=michaeladel06&theme=github_dark&hide_border=true&layout=compact" alt="Top Languages" />
 
 <br/>
 
